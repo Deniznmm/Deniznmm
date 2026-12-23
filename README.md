@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Programming languages: Python, JavaScript, Java, MATLAB"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/programming-dark.svg"><img src="profile/cards/programming-light.svg" width="100%" alt="Programming languages: Python, JavaScript, Java, MATLAB"></picture>
 </p>
 
 <p align="center">
